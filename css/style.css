@@ -205,6 +205,7 @@ nav .links a:hover {
 }
 .hero .wrap {
   display: block;
+  text-align: center;
 }
 .hero .role span {
   white-space: nowrap;
@@ -221,8 +222,8 @@ nav .links a:hover {
 }
 .hero p.lead {
   color: #d6def2;
-  max-width: none;
-  margin: 0 0 28px;
+  max-width: 980px;
+  margin: 0 auto 28px;
   font-size: clamp(17px, 1.4vw, 19px);
   line-height: 1.7;
 }
@@ -230,6 +231,7 @@ nav .links a:hover {
   margin-bottom: 26px;
 }
 .hero .cta {
+  justify-content: center;
   display: flex;
   flex-wrap: wrap;
   gap: 12px;

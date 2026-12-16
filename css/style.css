@@ -233,7 +233,7 @@ nav .links a:hover {
 .hero .btn:not(.pri) {
   color: #fff;
 }
-.hero img {
+.hero svg {
   width: 100%;
   height: auto;
   display: block;
@@ -242,7 +242,7 @@ nav .links a:hover {
   .hero .wrap {
     grid-template-columns: minmax(0, 1fr);
   }
-  .hero img {
+  .hero svg {
     max-width: 520px;
     margin: 0 auto;
   }
@@ -421,7 +421,7 @@ nav .links a:hover {
   background: #13285e;
   display: block;
 }
-.proj .art img {
+.proj .art svg {
   display: block;
   width: 100%;
   height: auto;

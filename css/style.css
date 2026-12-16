@@ -204,22 +204,10 @@ nav .links a:hover {
   color: #fff;
 }
 .hero .wrap {
-  display: grid;
-  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
-  gap: clamp(28px, 5vw, 80px);
-  align-items: center;
+  display: block;
 }
 .hero .role span {
   white-space: nowrap;
-}
-.hero-about {
-  border-inline-start: 3px solid var(--acc);
-  padding-inline-start: clamp(18px, 2.5vw, 32px);
-}
-@media (max-width: 900px) {
-  .hero .wrap {
-    grid-template-columns: minmax(0, 1fr);
-  }
 }
 .hero h1 {
   font-size: clamp(40px, 6vw, 64px);
@@ -233,8 +221,8 @@ nav .links a:hover {
 }
 .hero p.lead {
   color: #d6def2;
-  max-width: 62ch;
-  margin: 0;
+  max-width: none;
+  margin: 0 0 28px;
   font-size: clamp(17px, 1.4vw, 19px);
   line-height: 1.7;
 }

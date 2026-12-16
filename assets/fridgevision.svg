@@ -1,0 +1,166 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+                  viewBox="0 0 480 200"
+                 
+                 
+                >
+                  <rect width="480" height="200" fill="#13285e"></rect>
+                  <rect
+                    x="150"
+                    y="18"
+                    width="180"
+                    height="182"
+                    rx="14"
+                    fill="#e8ecf6"
+                  ></rect>
+                  <rect
+                    x="160"
+                    y="28"
+                    width="160"
+                    height="172"
+                    rx="8"
+                    fill="#ffffff"
+                  ></rect>
+                  <rect
+                    x="160"
+                    y="96"
+                    width="160"
+                    height="5"
+                    fill="#cfd8f2"
+                  ></rect>
+                  <rect
+                    x="160"
+                    y="156"
+                    width="160"
+                    height="5"
+                    fill="#cfd8f2"
+                  ></rect>
+                  <rect
+                    x="176"
+                    y="52"
+                    width="26"
+                    height="44"
+                    rx="6"
+                    fill="#9ee0c0"
+                  ></rect>
+                  <rect
+                    x="182"
+                    y="44"
+                    width="14"
+                    height="10"
+                    rx="3"
+                    fill="#5fb88f"
+                  ></rect>
+                  <circle cx="238" cy="80" r="16" fill="#ff8f6b"></circle>
+                  <circle cx="270" cy="82" r="14" fill="#ffd27a"></circle>
+                  <rect
+                    x="182"
+                    y="120"
+                    width="44"
+                    height="36"
+                    rx="6"
+                    fill="#ffe3a3"
+                  ></rect>
+                  <rect
+                    x="246"
+                    y="112"
+                    width="52"
+                    height="44"
+                    rx="8"
+                    fill="#8fb0ff"
+                  ></rect>
+                  <g fill="none" stroke="#e0115f" stroke-width="2.5">
+                    <rect x="170" y="38" width="38" height="62"></rect>
+                    <rect x="218" y="60" width="72" height="40"></rect>
+                    <rect x="240" y="106" width="64" height="54"></rect>
+                  </g>
+                  <g
+                    font-family="Red Hat Text"
+                    font-size="12"
+                    font-weight="600"
+                    fill="#fff"
+                  >
+                    <rect
+                      x="170"
+                      y="24"
+                      width="56"
+                      height="16"
+                      fill="#e0115f"
+                    ></rect>
+                    <text x="174" y="36">milk 0.94</text>
+                    <rect
+                      x="218"
+                      y="46"
+                      width="66"
+                      height="16"
+                      fill="#e0115f"
+                    ></rect>
+                    <text x="222" y="58">fruit 0.91</text>
+                    <rect
+                      x="240"
+                      y="92"
+                      width="70"
+                      height="16"
+                      fill="#e0115f"
+                    ></rect>
+                    <text x="244" y="104">cheese 0.88</text>
+                  </g>
+                  <g transform="translate(352 60)">
+                    <rect width="108" height="84" rx="12" fill="#1d3570"></rect>
+                    <text
+                      x="12"
+                      y="24"
+                      font-family="Red Hat Display"
+                      font-size="14"
+                      font-weight="700"
+                      fill="#fff"
+                    >
+                      Recipes
+                    </text>
+                    <rect
+                      x="12"
+                      y="36"
+                      width="80"
+                      height="8"
+                      rx="4"
+                      fill="#6f86c7"
+                    ></rect>
+                    <rect
+                      x="12"
+                      y="52"
+                      width="60"
+                      height="8"
+                      rx="4"
+                      fill="#6f86c7"
+                    ></rect>
+                    <rect
+                      x="12"
+                      y="68"
+                      width="70"
+                      height="8"
+                      rx="4"
+                      fill="#e0115f"
+                    ></rect>
+                  </g>
+                  <g transform="translate(26 70)">
+                    <rect width="100" height="64" rx="12" fill="#1d3570"></rect>
+                    <text
+                      x="12"
+                      y="26"
+                      font-family="Red Hat Display"
+                      font-size="14"
+                      font-weight="700"
+                      fill="#fff"
+                    >
+                      YOLO
+                    </text>
+                    <text
+                      x="12"
+                      y="46"
+                      font-family="Red Hat Text"
+                      font-size="12"
+                      fill="#a9b9e6"
+                    >
+                      trained by me
+                    </text>
+                  </g>
+                </svg>

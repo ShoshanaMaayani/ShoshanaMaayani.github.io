@@ -1,0 +1,233 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+            viewBox="0 0 520 400"
+           
+           
+          >
+            <defs>
+              <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#1b3a86"></stop>
+                <stop offset="1" stop-color="#0b1f4b"></stop>
+              </linearGradient>
+              <linearGradient id="sharp" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#ffb3cf"></stop>
+                <stop offset="1" stop-color="#e0115f"></stop>
+              </linearGradient>
+              <filter id="blur">
+                <feGaussianBlur stdDeviation="3.2"></feGaussianBlur>
+              </filter>
+            </defs>
+            <ellipse
+              cx="270"
+              cy="372"
+              rx="230"
+              ry="16"
+              fill="#061433"
+            ></ellipse>
+            <g>
+              <rect
+                x="24"
+                y="40"
+                width="250"
+                height="300"
+                rx="16"
+                fill="#13285e"
+              ></rect>
+              <rect
+                x="24"
+                y="40"
+                width="250"
+                height="34"
+                rx="16"
+                fill="#1c3678"
+              ></rect>
+              <rect x="24" y="58" width="250" height="16" fill="#1c3678"></rect>
+              <circle cx="46" cy="57" r="6" fill="#e0115f"></circle>
+              <circle cx="66" cy="57" r="6" fill="#6f86c7"></circle>
+              <circle cx="86" cy="57" r="6" fill="#6f86c7"></circle>
+              <text
+                x="250"
+                y="62"
+                text-anchor="end"
+                font-family="Red Hat Text"
+                font-size="12"
+                fill="#a9b9e6"
+              >
+                enhance.ts
+              </text>
+              <g font-family="monospace" font-size="12.5">
+                <text x="44" y="104" fill="#ff8fb6">router</text>
+                <text x="92" y="104" fill="#cfd8f2">.post(</text>
+                <text x="56" y="126" fill="#9ee0c0">"/api/images/:id"</text>
+                <text x="44" y="148" fill="#cfd8f2">validateUuid,</text>
+                <text x="44" y="170" fill="#cfd8f2">
+                  async (req, res) =&gt; {
+                </text>
+                <text x="44" y="192" fill="#8fb0ff">const r = await</text>
+                <text x="44" y="214" fill="#cfd8f2">enhance(req.id)</text>
+                <text x="44" y="236" fill="#8fb0ff">res.json(r)</text>
+                <text x="44" y="258" fill="#cfd8f2">})</text>
+              </g>
+              <rect
+                x="44"
+                y="282"
+                width="120"
+                height="8"
+                rx="4"
+                fill="#2a4590"
+              ></rect>
+              <rect
+                x="44"
+                y="300"
+                width="170"
+                height="8"
+                rx="4"
+                fill="#2a4590"
+              ></rect>
+              <rect
+                x="44"
+                y="318"
+                width="90"
+                height="8"
+                rx="4"
+                fill="#2a4590"
+              ></rect>
+            </g>
+            <g>
+              <rect
+                x="236"
+                y="76"
+                width="262"
+                height="230"
+                rx="16"
+                fill="#f4f6fb"
+              ></rect>
+              <rect
+                x="236"
+                y="76"
+                width="262"
+                height="230"
+                rx="16"
+                fill="none"
+                stroke="#c9d3ec"
+              ></rect>
+              <g>
+                <rect
+                  x="256"
+                  y="96"
+                  width="222"
+                  height="150"
+                  rx="8"
+                  fill="#22305a"
+                ></rect>
+                <g filter="url(#blur)" opacity=".55">
+                  <circle cx="300" cy="140" r="18" fill="#b9a36a"></circle>
+                  <path
+                    d="M256 246 L310 176 L346 214 L378 186 L420 246 Z"
+                    fill="#3b4a6e"
+                  ></path>
+                </g>
+                <g>
+                  <rect
+                    x="367"
+                    y="96"
+                    width="111"
+                    height="150"
+                    fill="url(#sky)"
+                  ></rect>
+                  <circle cx="440" cy="132" r="16" fill="#ffd27a"></circle>
+                  <path d="M367 246 L378 186 L420 246 Z" fill="#7d93d6"></path>
+                  <path
+                    d="M392 246 L436 178 L478 236 L478 246 Z"
+                    fill="#5f78c4"
+                  ></path>
+                  <path d="M436 178 L450 200 L428 206 Z" fill="#e9eefb"></path>
+                </g>
+                <line
+                  x1="367"
+                  y1="92"
+                  x2="367"
+                  y2="250"
+                  stroke="#e0115f"
+                  stroke-width="3"
+                ></line>
+                <circle cx="367" cy="171" r="11" fill="#e0115f"></circle>
+                <path
+                  d="M362 171h10M366 167l-4 4 4 4M368 167l4 4-4 4"
+                  stroke="#fff"
+                  stroke-width="1.6"
+                  fill="none"
+                ></path>
+              </g>
+              <text
+                x="300"
+                y="268"
+                text-anchor="middle"
+                font-family="Red Hat Text"
+                font-size="13"
+                fill="#4a5672"
+              >
+                before
+              </text>
+              <text
+                x="430"
+                y="268"
+                text-anchor="middle"
+                font-family="Red Hat Text"
+                font-size="13"
+                fill="#0b1630"
+                font-weight="600"
+              >
+                enhanced
+              </text>
+              <rect
+                x="256"
+                y="280"
+                width="140"
+                height="8"
+                rx="4"
+                fill="#dfe4ef"
+              ></rect>
+              <rect
+                x="256"
+                y="280"
+                width="104"
+                height="8"
+                rx="4"
+                fill="url(#sharp)"
+              ></rect>
+              <text
+                x="256"
+                y="302"
+                font-family="Red Hat Text"
+                font-size="12"
+                fill="#4a5672"
+              >
+                quality score
+              </text>
+            </g>
+            <g transform="translate(430 292)">
+              <path
+                d="M40 0 L76 12 V44 C76 68 60 84 40 92 C20 84 4 68 4 44 V12 Z"
+                fill="#e0115f"
+              ></path>
+              <path
+                d="M40 0 L76 12 V44 C76 68 60 84 40 92 Z"
+                fill="#b80c4e"
+              ></path>
+              <rect
+                x="27"
+                y="40"
+                width="26"
+                height="22"
+                rx="4"
+                fill="#fff"
+              ></rect>
+              <path
+                d="M31 40 V33 a9 9 0 0 1 18 0 V40"
+                stroke="#fff"
+                stroke-width="5"
+                fill="none"
+              ></path>
+              <circle cx="40" cy="50" r="3.5" fill="#e0115f"></circle>
+            </g>
+          </svg>

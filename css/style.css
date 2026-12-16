@@ -248,7 +248,7 @@ nav .links a:hover {
   font-size: clamp(18px, 2.2vw, 24px);
   font-weight: 600;
   color: #ffd0e1;
-  margin: 0 0 18px;
+  margin: 0 0 26px;
 }
 .hero .role span {
   white-space: nowrap;
@@ -256,28 +256,21 @@ nav .links a:hover {
 .hero .role b {
   color: var(--acc);
 }
-.hero p.lead {
-  max-width: 34em;
-  margin: 0 0 26px;
-  font-size: clamp(17px, 1.6vw, 20px);
+.hero .hi {
+  margin: 0 0 4px;
+  font-size: clamp(20px, 2.4vw, 26px);
+  font-weight: 600;
+  color: #ffd0e1;
+}
+.hero .intro {
+  max-width: 46em;
+  margin: 0 0 30px;
+  font-size: clamp(17px, 1.5vw, 19px);
+  line-height: 1.75;
   color: #d6def2;
 }
-.hero .stack {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 10px;
-  list-style: none;
-  margin: 0 0 32px;
-  padding: 0;
-}
-.hero .stack li {
-  padding: 6px 14px;
-  border-radius: 999px;
-  background: rgba(255, 255, 255, 0.08);
-  border: 1px solid rgba(255, 255, 255, 0.18);
-  font-size: 15px;
-  font-weight: 500;
+.hero .intro p {
+  margin: 0 0 14px;
 }
 .hero .cta {
   display: flex;
